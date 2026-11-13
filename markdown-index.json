@@ -1,0 +1,89 @@
+[
+  {
+    "name": "AI",
+    "type": "directory",
+    "children": [
+      {
+        "name": "RAG",
+        "type": "directory",
+        "children": [
+          {
+            "name": "chunking",
+            "type": "file",
+            "path": "notes/AI/RAG/chunking.md"
+          },
+          {
+            "name": "evaluation",
+            "type": "directory",
+            "children": [
+              {
+                "name": "RAGAs",
+                "type": "file",
+                "path": "notes/AI/RAG/evaluation/RAGAs.md"
+              }
+            ]
+          },
+          {
+            "name": "step-by-step",
+            "type": "file",
+            "path": "notes/AI/RAG/step-by-step.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Techincals",
+    "type": "directory",
+    "children": [
+      {
+        "name": "IDEs",
+        "type": "directory",
+        "children": [
+          {
+            "name": "android_sdk_cli",
+            "type": "file",
+            "path": "notes/Techincals/IDEs/android_sdk_cli.md"
+          },
+          {
+            "name": "vscode",
+            "type": "file",
+            "path": "notes/Techincals/IDEs/vscode.md"
+          }
+        ]
+      },
+      {
+        "name": "Markdown",
+        "type": "directory",
+        "children": [
+          {
+            "name": "formatting",
+            "type": "file",
+            "path": "notes/Techincals/Markdown/formatting.md"
+          },
+          {
+            "name": "github_markdown_format",
+            "type": "file",
+            "path": "notes/Techincals/Markdown/github_markdown_format.md"
+          }
+        ]
+      },
+      {
+        "name": "version_control",
+        "type": "directory",
+        "children": [
+          {
+            "name": "git",
+            "type": "file",
+            "path": "notes/Techincals/version_control/git.md"
+          },
+          {
+            "name": "git_multiple_accounts",
+            "type": "file",
+            "path": "notes/Techincals/version_control/git_multiple_accounts.md"
+          }
+        ]
+      }
+    ]
+  }
+]

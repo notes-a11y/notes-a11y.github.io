@@ -1,0 +1,20 @@
+#!/bin/sh
+
+if ! python scripts/build_markdown_index.py; then
+    echo "Pre-commit: Markdown index generation failed; commit aborted." >&2
+    exit 1
+fi
+
+if git diff --quiet -- markdown-index.json; then
+    exit 0
+else
+    diff_status=$?
+    if [ "$diff_status" -eq 1 ]; then
+        echo "Pre-commit: markdown-index.json is out of date or unstaged." >&2
+        echo "Stage the generated file with: git add markdown-index.json" >&2
+        exit 1
+    fi
+
+    echo "Pre-commit: could not compare markdown-index.json with the index." >&2
+    exit "$diff_status"
+fi
